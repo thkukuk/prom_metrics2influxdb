@@ -43,6 +43,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/thkukuk/mqtt-exporter v0.4.4 h1:bs0IKtdxMvaInnRp8OMsPGIGViqc2QnQ/2q3NLtjtns=
 github.com/thkukuk/mqtt-exporter v0.4.4/go.mod h1:iD0Qc/iCVQvjzlPhKv4U9vxcVSvevYUfeDe8gJoNTxE=
+github.com/thkukuk/mqtt-exporter v0.4.5 h1:90MU7mRbtZdwBzTPP9mpZcmUkVZ9V3yn/Zooj1ZcoLI=
+github.com/thkukuk/mqtt-exporter v0.4.5/go.mod h1:iD0Qc/iCVQvjzlPhKv4U9vxcVSvevYUfeDe8gJoNTxE=
 go.yaml.in/yaml/v2 v2.4.5 h1:a5nxWvYi94DRl6QSLlTbLpVmutgx2qg8EVjnJtuFpwI=
 go.yaml.in/yaml/v2 v2.4.5/go.mod h1:gMZqIpDtDqOfM0uNfy0SkpRhvUryYH0Z6wdMYcacYXQ=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
