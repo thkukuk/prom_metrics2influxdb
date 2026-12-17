@@ -5,16 +5,16 @@ GO_MD2MAN ?= go-md2man
 
 VERSION := $(shell cat VERSION)
 USE_VENDOR =
-LOCAL_LDFLAGS = -buildmode=pie -ldflags "-X=github.com/thkukuk/prom_metrics2influxdb/cmd/prom_metrics2influxdb.Version=$(VERSION)"
+LOCAL_LDFLAGS = -buildmode=pie -ldflags "-X=main.Version=$(VERSION)"
 
 .PHONY: all api build vendor
 all: dep build
 
 dep: ## Get the dependencies
-	@$(GO) get -v -d ./...
+	@$(GO) get -v ./...
 
 update: ## Get and update the dependencies
-	@$(GO) get -v -d -u ./...
+	@$(GO) get -v -u ./...
 
 tidy: ## Clean up dependencies
 	@$(GO) mod tidy
