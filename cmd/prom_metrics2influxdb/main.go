@@ -13,6 +13,7 @@ import (
 
 	dto "github.com/prometheus/client_model/go"
 	"github.com/prometheus/common/expfmt"
+	"github.com/prometheus/common/model"
 
 	"gopkg.in/yaml.v3"
 	"github.com/spf13/cobra"
@@ -68,7 +69,7 @@ func parseMF(url string) (map[string]*dto.MetricFamily, error) {
 	if strings.HasPrefix(url, "http") {
 		resp, err := http.Get(url)
 		if err != nil {
-			return nil, fmt.Errorf("get %q: %v", err)
+			return nil, fmt.Errorf("get %q: %v", url, err)
 		}
 		defer resp.Body.Close()
 		reader = resp.Body
@@ -79,7 +80,7 @@ func parseMF(url string) (map[string]*dto.MetricFamily, error) {
 		}
 	}
 
-    var parser expfmt.TextParser
+    parser := expfmt.NewTextParser(model.UTF8Validation)
     mf, err := parser.TextToMetricFamilies(reader)
     if err != nil {
         return nil, err
